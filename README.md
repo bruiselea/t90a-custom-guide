@@ -5,6 +5,14 @@ ALIENTEK T90A はんだごての **起動画面アニメーション・起動音
 
 ## カスタムするとこうなる
 
+### 実機
+
+[![実機で動いている様子](docs/img/real_device.gif)](docs/img/real_device.mp4)
+
+*クリックすると音付きの動画（mp4）が開きます。起動アニメ → 「ボタンを押して」画面 → メイン画面の順に映っています。*
+
+### エミュレータでの描画
+
 **起動画面**：静止画のロゴの代わりに、約 8.5 秒のアニメーションと BGM・効果音
 
 ![起動アニメーション](docs/img/boot_anim.gif)
@@ -19,12 +27,12 @@ ALIENTEK T90A はんだごての **起動画面アニメーション・起動音
 
 **起動直後の「ボタンを押して」画面**：白い線画のはんだごてで、押すボタンだけを黄色く点滅
 
-画像はどれも、改造したファームを PC 上のエミュレータで動かして描画したものです。
+「実機」以外の画像は、改造したファームを PC 上のエミュレータで動かして描画したものです。
 実機で動いている様子は作者の X で紹介しています → [@nuunnuunnuunnu](https://x.com/nuunnuunnuunnu)
 
 > [!NOTE]
 > 公開用の画像では、起動アニメの文字を OFL ライセンスの BIZ UDゴシック で描き直しています。
-> メイン画面のキャラクター絵は作者の個人キャラクターなので外しています。
+> エミュレータの画像では、メイン画面のキャラクター絵（作者の個人キャラクター）を外しています。
 
 > [!WARNING]
 > **非公式・自己責任です。** このリポジトリは ALIENTEK（正点原子）とは一切関係がありません。
@@ -64,6 +72,7 @@ ALIENTEK T90A はんだごての **起動画面アニメーション・起動音
 8. [ツールチェーン・リンカ配置・エミュレータ検証](docs/08-toolchain-verification.md)
 9. [安全対策と復旧方法](docs/09-safety-recovery.md)
 10. [素材集（自作フォント・レイアウト）](docs/10-assets.md)
+11. [どこまでできる？（容量・アニメの長さ・ブザーの音域）](docs/11-limits.md)
 
 付録: [アドレス早見表](docs/appendix-addresses.md)
 
@@ -87,6 +96,7 @@ only documentation and short illustrative snippets. Heater and temperature contr
 
 - 文章: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 文中のコード片: MIT
-- `assets/` の自作フォント・レイアウト画像と `docs/img/` の画像・音: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)（自由に使ってください）
+- `assets/` の自作フォント・レイアウト画像と `docs/img/` の画像・音（実機動画 `real_device.*` を除く）: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)（自由に使ってください）
+- 実機動画 `docs/img/real_device.*`: 作者に著作権があります（転載はご相談ください）
 
 ALIENTEK / T90 は各権利者の商標です。
