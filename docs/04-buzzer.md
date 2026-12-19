@@ -1,5 +1,7 @@
 # 4. ブザーで音楽を鳴らす
 
+実際にファームが鳴らす音（エミュレータで TIM1 を記録して WAV 化したもの）: [boot_sound.wav](img/boot_sound.wav) ／ 映像付き: [boot_anim_sound.mp4](img/boot_anim_sound.mp4)
+
 ## ハードウェア
 
 - **パッシブブザー** を TIM1（`0x40012C00`）の CH1/CH1N の PWM で鳴らしています
