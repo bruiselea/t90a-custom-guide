@@ -73,6 +73,7 @@ ALIENTEK T90A はんだごての **起動画面アニメーション・起動音
 9. [安全対策と復旧方法](docs/09-safety-recovery.md)
 10. [素材集（自作フォント・レイアウト）](docs/10-assets.md)
 11. [どこまでできる？（容量・アニメの長さ・ブザーの音域）](docs/11-limits.md)
+12. [没シーン集（起動アニメの 2〜4 幕）](docs/12-unused-scenes.md)
 
 付録: [アドレス早見表](docs/appendix-addresses.md)
 
